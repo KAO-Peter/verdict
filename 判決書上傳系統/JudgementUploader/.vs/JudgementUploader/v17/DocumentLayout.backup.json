@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\manualuploadform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:manualuploadform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\iservices\\ijudgementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:iservices\\ijudgementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\manualuploadform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:manualuploadform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\services\\judgementservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:services\\judgementservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\utilities\\flexibledatetimeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:utilities\\flexibledatetimeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\repository\\judgementrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:repository\\judgementrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\irepository\\ijudgementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:irepository\\ijudgementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\models\\judgement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:models\\judgement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|d:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\judgementuploader\\judgementuploader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52526D1-BF8F-40BB-A6A3-72CC57475796}|JudgementUploader.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 510,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T09:26:58.19Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IJudgementService.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\IServices\\IJudgementService.cs",
+              "RelativeDocumentMoniker": "IServices\\IJudgementService.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\IServices\\IJudgementService.cs",
+              "RelativeToolTip": "IServices\\IJudgementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T09:39:24.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlexibleDateTimeConverter.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Utilities\\FlexibleDateTimeConverter.cs",
+              "RelativeDocumentMoniker": "Utilities\\FlexibleDateTimeConverter.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Utilities\\FlexibleDateTimeConverter.cs",
+              "RelativeToolTip": "Utilities\\FlexibleDateTimeConverter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:15:20.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManualUploadForm.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\ManualUploadForm.cs",
+              "RelativeDocumentMoniker": "ManualUploadForm.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\ManualUploadForm.cs",
+              "RelativeToolTip": "ManualUploadForm.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwGgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:53:25.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JudgementService .cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Services\\JudgementService .cs",
+              "RelativeDocumentMoniker": "Services\\JudgementService .cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Services\\JudgementService .cs",
+              "RelativeToolTip": "Services\\JudgementService .cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwMMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:50:31.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManualUploadForm.Designer.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\ManualUploadForm.Designer.cs",
+              "RelativeDocumentMoniker": "ManualUploadForm.Designer.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\ManualUploadForm.Designer.cs",
+              "RelativeToolTip": "ManualUploadForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:59:04.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IJudgementRepository.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\IRepository\\IJudgementRepository.cs",
+              "RelativeDocumentMoniker": "IRepository\\IJudgementRepository.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\IRepository\\IJudgementRepository.cs",
+              "RelativeToolTip": "IRepository\\IJudgementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:14:13.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JudgementRepository .cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Repository\\JudgementRepository .cs",
+              "RelativeDocumentMoniker": "Repository\\JudgementRepository .cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Repository\\JudgementRepository .cs",
+              "RelativeToolTip": "Repository\\JudgementRepository .cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAuwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:48:57.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Judgement.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Models\\Judgement.cs",
+              "RelativeDocumentMoniker": "Models\\Judgement.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Models\\Judgement.cs",
+              "RelativeToolTip": "Models\\Judgement.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:47:48.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\frog-jump\\\u5C08\u6848\\\u8CC7\u7B56\u6703\\JudgementUploader\\JudgementUploader\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:59:30.941Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
